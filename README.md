@@ -31,6 +31,5 @@ Analysed 16 weeks of Zippto restaurant delivery data to evaluate the performance
 - Interactive Power BI dashboard
 - Business analysis report and CFO memo
 
-**Dashboard:** [Insert public Power BI link]
 
 **Project Category:** Business Intelligence & Data Analytics
